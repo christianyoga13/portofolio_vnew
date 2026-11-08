@@ -2,6 +2,7 @@
 
 import { useEffect, useState, useRef } from "react";
 import PhysicsBadges from "../components/PhysicsBadges";
+import SnoopyWalk from "../components/SnoopyWalk";
 
 export default function HeroSection() {
   const [badgeBounds, setBadgeBounds] = useState(null);
@@ -41,6 +42,7 @@ export default function HeroSection() {
           CHRISTIAN YOGA SHANDY KURNIADI
         </h1>
       </div>
+      <SnoopyWalk />
     </div>
   );
 }
