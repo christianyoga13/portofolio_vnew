@@ -13,6 +13,22 @@ export default function PortfolioSection() {
 
   const projects = [
     {
+      id: 11,
+      title: "Dinding Reuni",
+      description: "Interactive Memory Board with Photos, Music & QR Check-in (Next.js + Supabase)",
+      category: "Web Development",
+      image: "/projects/dinding-reuni.jpg",
+      year: "2026"
+    },
+    {
+      id: 12,
+      title: "Cilegon SportsBooking",
+      description: "Sports Venue Booking Mobile App (Kotlin + Firebase)",
+      category: "Mobile Development",
+      image: "/projects/cilegon-sportsbooking.jpg",
+      year: "2025"
+    },
+    {
       id: 1,
       title: "Pickbooth",
       description: "AI-Powered Photo Booth SaaS Platform",
