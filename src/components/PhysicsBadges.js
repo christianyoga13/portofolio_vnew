@@ -90,18 +90,19 @@ export default function PhysicsBadges({ groundY, ceilingY = 0 }) {
 
     const areaHeight = floor - ceiling;
     const startPositions = [
-      { x: width * 0.2, y: ceiling + areaHeight * 0.15 },
-      { x: width * 0.6, y: ceiling + areaHeight * 0.1 },
-      { x: width * 0.45, y: ceiling + areaHeight * 0.18 },
-      { x: width * 0.35, y: ceiling + areaHeight * 0.25 },
-      { x: width * 0.15, y: ceiling + areaHeight * 0.3 },
-      { x: width * 0.8, y: ceiling + areaHeight * 0.05 },
-      { x: width * 0.5, y: ceiling + areaHeight * 0.2 },
+      { x: width * 0.18, y: ceiling + areaHeight * 0.12 },
+      { x: width * 0.62, y: ceiling + areaHeight * 0.1 },
+      { x: width * 0.42, y: ceiling + areaHeight * 0.18 },
+      { x: width * 0.78, y: ceiling + areaHeight * 0.22 },
+      { x: width * 0.28, y: ceiling + areaHeight * 0.28 },
+      { x: width * 0.55, y: ceiling + areaHeight * 0.26 },
+      { x: width * 0.12, y: ceiling + areaHeight * 0.2 },
+      { x: width * 0.86, y: ceiling + areaHeight * 0.14 },
     ];
 
     BADGES.forEach((badge, i) => {
       const size = getBodySize(badge);
-      const pos = startPositions[i];
+      const pos = startPositions[i % startPositions.length];
       const chamfer =
         badge.type === "circle"
           ? { radius: size.w / 2 }
