@@ -6,6 +6,8 @@ import Matter from "matter-js";
 const BADGES = [
   { id: "frontend", label: "FRONTEND DEVELOPER", type: "pill", rotate: -15 },
   { id: "engineer", label: "SOFTWARE ENGINEER", type: "pill", rotate: 20 },
+  { id: "fullstack developer", label: "FULLSTACK DEVELOPER", type: "pill", rotate: 30 },
+  { id: "quality assurance", label: "QUALITY ASSURANCE", type: "pill", rotate: 25 },
   { id: "wordpress", label: "WORDPRESS DEVELOPER", type: "pill", rotate: -8 },
   { id: "nama", label: "Yoga", type: "pill-sm", rotate: 5 },
   { id: "asterisk", label: "✻", type: "circle", rotate: 0 },
@@ -369,8 +371,8 @@ export default function PhysicsBadges({ groundY, ceilingY = 0 }) {
       <div key={badge.id} style={style}>
         <div
           className={`border border-black/30 dark:border-white/60 rounded-full tracking-wider uppercase bg-white dark:bg-[#0a0a0a] text-black dark:text-white flex items-center justify-center whitespace-nowrap transition-colors duration-300 select-none shadow-sm ${isPillSm
-              ? "px-3 py-1.5 text-[11px] md:px-8 md:py-4 md:text-base lg:text-lg font-medium"
-              : "px-3.5 py-2 text-[11px] md:px-10 md:py-5 md:text-base lg:text-lg font-medium"
+            ? "px-3 py-1.5 text-[11px] md:px-8 md:py-4 md:text-base lg:text-lg font-medium"
+            : "px-3.5 py-2 text-[11px] md:px-10 md:py-5 md:text-base lg:text-lg font-medium"
             }`}
         >
           {badge.label}
