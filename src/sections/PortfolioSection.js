@@ -33,7 +33,7 @@ export default function PortfolioSection() {
       title: "Pickbooth",
       description: "AI-Powered Photo Booth SaaS Platform",
       category: "SaaS Development",
-      image: "/projects/pickbooth.png",
+      image: "/projects/pickbooth.jpg",
       year: "2025",
       status: "coming-soon"
     },
